@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Inacio Barbosa</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .contact-wrapper { display:grid; gap:24px; }
+    .contact-nav { background:#fff; border-radius:24px; padding:18px; box-shadow:var(--shadow); border:1px solid rgba(181,31,45,.08); }
+    .contact-nav h2 { margin:0 0 14px; color:var(--red-deep); font-size:28px; }
+    .contact-nav .cards-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+    .contact-layout { display:grid; grid-template-columns: .95fr 1.05fr; gap:24px; align-items:start; }
+    .contact-info, .contact-form-card { background:#fff; border-radius:28px; padding:30px; box-shadow:var(--shadow); border:1px solid rgba(181,31,45,.08); }
+    .contact-info h2, .contact-form-card h2 { margin:0 0 14px; color:var(--red-deep); font-size:30px; }
+    .contact-info p { margin:0 0 14px; color:var(--muted); font-size:17px; line-height:1.8; }
+    .contact-details { display:grid; gap:12px; margin-top:18px; }
+    .contact-pill { padding:14px 16px; border-radius:18px; background:var(--surface-soft); color:var(--red-deep); font-weight:700; border:1px solid rgba(181,31,45,.08); }
+    .contact-form { display:grid; gap:16px; }
+    .form-row { display:grid; gap:16px; grid-template-columns:1fr 1fr; }
+    .field { display:grid; gap:8px; }
+    .field label { font-weight:700; color:var(--red-deep); font-size:14px; }
+    .field input, .field textarea {
+      width:100%; border:1px solid #d7dce3; border-radius:16px; padding:14px 16px;
+      font:inherit; color:var(--text); background:#fff;
+    }
+    .field textarea { min-height:180px; resize:vertical; }
+    .field input:focus, .field textarea:focus {
+      outline:none; border-color:var(--red); box-shadow:0 0 0 3px rgba(181,31,45,.12);
+    }
+    .submit-btn {
+      border:none; border-radius:999px; padding:15px 22px; font:inherit; font-weight:700;
+      background:linear-gradient(135deg,var(--red),var(--red-dark)); color:#fff; cursor:pointer;
+      box-shadow:0 14px 28px rgba(181,31,45,.18);
+    }
+    .submit-btn:hover { transform:translateY(-1px); }
+    .form-note { margin:0; color:var(--muted); font-size:14px; line-height:1.7; }
+    @media (max-width: 900px) {
+      .contact-layout { grid-template-columns:1fr; }
+      .contact-nav .cards-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    }
+    @media (max-width: 640px) {
+      .form-row { grid-template-columns:1fr; }
+      .contact-nav, .contact-info, .contact-form-card { padding:22px; border-radius:24px; }
+    }
+  </style>
+</head>
+<body class="page-body has-fixed-cards">
+  <nav class="fixed-cards-nav">
+    <div class="fixed-cards-nav-inner">
+      <a class="fixed-card-link" href="index.html">Início</a>
+      <a class="fixed-card-link" href="tecnologia.html">Tecnologia</a>
+      <a class="fixed-card-link" href="robotica.html">Robótica</a>
+      <a class="fixed-card-link" href="projetos.html">Projetos</a>
+      <a class="fixed-card-link" href="escopo.html">Escopo</a>
+      <a class="fixed-card-link" href="quem-sou.html">Quem sou</a>
+      <a class="fixed-card-link active" href="contato.html">Contato</a>
+    </div>
+  </nav>
+
+  <main class="page-shell">
+    <div class="page-topbar">
+      <div class="page-brand">
+        <img src="assets/img/unnamed.gif" alt="Logo do portal">
+        <div>
+          <strong>Inacio Barbosa</strong>
+          <span>Tecnologia, Inovação e Robótica</span>
+        </div>
+      </div>
+      <a class="page-home-link" href="index.html">Voltar para a página inicial</a>
+    </div>
+
+    <section class="page-split-card">
+      <div class="split-card-primary">
+        <p class="section-tag">Contato</p>
+        <h1>Fale comigo pelo portal</h1>
+        <p>Preencha o formulário para enviar sua mensagem. As respostas serão encaminhadas para <strong>inacio767@gmail.com</strong>.</p>
+      </div>
+      <aside class="split-card-secondary">
+        <h2>Canal direto</h2>
+        <p>Use este espaço para dúvidas, sugestões, projetos e parcerias relacionadas a tecnologia, robótica e inovação na escola.</p>
+      </aside>
+    </section>
+
+    <section class="contact-wrapper">
+      <div class="contact-nav">
+        <p class="section-tag">Acessos rápidos</p>
+        <h2>Páginas do portal</h2>
+        <div class="cards-grid">
+          <a class="index-card card-red" href="index.html">Início</a>
+          <a class="index-card card-pink" href="tecnologia.html">Tecnologia</a>
+          <a class="index-card card-gold" href="robotica.html">Robótica</a>
+          <a class="index-card card-blue" href="projetos.html">Projetos</a>
+          <a class="index-card card-red" href="escopo.html">Escopo</a>
+          <a class="index-card card-pink" href="quem-sou.html">Quem sou</a>
+          <a class="index-card card-gold" href="contato.html">Contato</a>
+        </div>
+      </div>
+
+      <div class="contact-layout">
+        <section class="contact-info">
+          <p class="section-tag">Informações</p>
+          <h2>Entre em contato</h2>
+          <p>Este formulário foi preparado para facilitar o recebimento de mensagens diretamente pelo site.</p>
+          <p>Ao enviar pela primeira vez, o serviço pode pedir a confirmação do e-mail de destino para ativar o recebimento.</p>
+          <div class="contact-details">
+            <div class="contact-pill">E-mail de recebimento: inacio767@gmail.com</div>
+            <div class="contact-pill">Página: contato.html</div>
+            <div class="contact-pill">Envio via formulário web</div>
+          </div>
+        </section>
+
+        <section class="contact-form-card">
+          <p class="section-tag">Formulário</p>
+          <h2>Envie sua mensagem</h2>
+          <form class="contact-form" action="https://formsubmit.co/inacio767@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Nova mensagem enviada pelo portal">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="contato.html">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+              </div>
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="telefone">Telefone</label>
+                <input type="text" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+              </div>
+              <div class="field">
+                <label for="assunto">Assunto</label>
+                <input type="text" id="assunto" name="assunto" placeholder="Assunto da mensagem" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem" required></textarea>
+            </div>
+
+            <button class="submit-btn" type="submit">Enviar mensagem</button>
+            <p class="form-note">Após o primeiro envio, confirme a ativação do e-mail caso o serviço solicite.</p>
+          </form>
+        </section>
+      </div>
+    </section>
+
+    <div class="page-footer">
+      <p>Inacio Barbosa &amp; gpt</p>
+      <a class="back-link" href="index.html">Ir para a home</a>
+    </div>
+  </main>
+</body>
+</html>
